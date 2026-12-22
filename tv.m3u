@@ -1,16 +1,19 @@
 #EXTM3U
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/dea986d20115216c05d1a45ba9a6162e.png!w80",00:00 | Al-Ittihad FC vs Al-Shabab
-https://live05.wecile.app/live/79665343.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/e52f6ac53681289c91703501a960cb3c.png!w80",07:00 | Charlotte Hornets vs Philadelphia 76ers
+https://live05.wecile.app/live/87379114.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/9dc9c8f928d5cafdc90a747fe0439c2d.png!w80",00:00 | CLB Trabzonspor vs CLB Kocaelispor
-https://live05.wecile.app/live/07808742.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png!w80",07:30 | Miami Heat vs Chicago Bulls
+https://live05.wecile.app/live/19919577.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/d8fef73043961d11ed61a37476a54568.png!w80",01:00 | Univ. Craiova vs Otelul
-https://live05.wecile.app/live/18812304.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80",07:00 | Cleveland Cavaliers vs New York Knicks
+https://live05.wecile.app/live/90865415.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/03645e9c1d7fd2c48705622f52fd901e.png!w80",00:00 | Wolfsburg Nữ vs Liên minh phụ nữ Berlin
-https://live05.wecile.app/live/99121525.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/5305d1a7b721b5bef418041eff53ba82.png!w80",08:00 | San Antonio Spurs vs Milwaukee Bucks
+https://live05.wecile.app/live/56998120.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/952ab041b861b04dee0bc92f155a2a32.png!w80",00:00 | CLB Manisa BB Spor vs CLB Sariyer
-https://live05.wecile.app/live/97885009.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80",08:00 | Minnesota Timberwolves vs Phoenix suns
+https://live05.wecile.app/live/82054853.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",08:00 | New Orleans Pelicans vs Memphis Grizzlies
+https://live05.wecile.app/live/41943555.m3u8
 
