@@ -24,556 +24,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "CO LA TV-195000",
-          "name": "⚽ 19:50 | Al Jazira vs CLB Al Dhafra",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-195000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-195000",
-                  "name": "19:50 | Al Jazira vs CLB Al Dhafra",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-195000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/08552895.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-194500",
-          "name": "⚽ 19:45 | Emirates Club vs Dubba Al Husun",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/2573bf2c6c4ddc6dbce17e19c469d228.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-194500",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-194500",
-                  "name": "19:45 | Emirates Club vs Dubba Al Husun",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-194500",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/07428422.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-195000",
-          "name": "⚽ 19:50 | CLB Al Arabi vs FC Anh Hùng Vùng Vịnh",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/85e4815a287ffb7dae9cb3235c13de47.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-195000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-195000",
-                  "name": "19:50 | CLB Al Arabi vs FC Anh Hùng Vùng Vịnh",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-195000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/75915087.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-200000",
-          "name": "⚽ 20:00 | CLB Stade Tunisien vs Thể thao trẻ Omrane",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/7dce2557fda84aa53fac0b709d6581af.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-200000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-200000",
-                  "name": "20:00 | CLB Stade Tunisien vs Thể thao trẻ Omrane",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-200000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/49572724.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-203000",
-          "name": "⚽ 20:30 | Al Zawraa vs Al Karma",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/17e3cb55af2ada9d234099c573f8a81e.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-203000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-203000",
-                  "name": "20:30 | Al Zawraa vs Al Karma",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-203000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/99121525.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-210000",
-          "name": "⚽ 21:00 | Al Ramtha vs Al Wehdat",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/c2e153d0aab300e5ef811234c98cdbe6.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-210000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-210000",
-                  "name": "21:00 | Al Ramtha vs Al Wehdat",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-210000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/14830711.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-220000",
-          "name": "⚽ 22:00 | AL Minaa vs Al Jolan SC",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/8f6a96375a4c1fb7540460af4bd51c27.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-220000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-220000",
-                  "name": "22:00 | AL Minaa vs Al Jolan SC",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-220000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/33982309.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-220000",
-          "name": "⚽ 22:00 | Al-Ittifaq vs FC A'Ali",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/8e8af327f53451563a715a0e1be48668.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-220000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-220000",
-                  "name": "22:00 | Al-Ittifaq vs FC A'Ali",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-220000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/87547578.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-220000",
-          "name": "⚽ 22:00 | Manama Club vs Al Najma",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/1eabcf4f6eb3d6c739699f06a3033217.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-220000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-220000",
-                  "name": "22:00 | Manama Club vs Al Najma",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-220000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/88508431.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-223500",
-          "name": "⚽ 22:35 | CLB Al Ahli vs Al Wahda",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-223500",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-223500",
-                  "name": "22:35 | CLB Al Ahli vs Al Wahda",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-223500",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/79665343.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "CO LA TV-000000",
-          "name": "⚽ 00:00 | New York Knicks vs San Antonio Spurs",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "image": {
-            "padding": 1,
-            "background_color": "#ececec",
-            "display": "contain",
-            "url": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
-            "width": 1600,
-            "height": 1200
-          },
-          "labels": [
-            {
-              "text": "● Live",
-              "position": "top-left",
-              "color": "#00ffffff",
-              "text_color": "#ff0000"
-            }
-          ],
-          "sources": [
-            {
-              "id": "CO LA TV-000000",
-              "name": "CO LA TV",
-              "contents": [
-                {
-                  "id": "CO LA TV-000000",
-                  "name": "00:00 | New York Knicks vs San Antonio Spurs",
-                  "streams": [
-                    {
-                      "id": "CO LA TV-000000",
-                      "name": "Chính",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1",
-                          "name": "Link 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://live05.wecile.app/live/41943555.m3u8"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "CO LA TV-023000",
           "name": "⚽ 02:30 | Đội bóng rổ Boston Celtics vs Miami Heat",
           "type": "single",
@@ -825,7 +275,7 @@
         },
         {
           "id": "CO LA TV-140000",
-          "name": "⚽ 14:00 | Lee Man Warriors vs thành phố Kowloon",
+          "name": "⚽ 14:00 | Lee Man vs Kowloon City",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -852,7 +302,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-140000",
-                  "name": "14:00 | Lee Man Warriors vs thành phố Kowloon",
+                  "name": "14:00 | Lee Man vs Kowloon City",
                   "streams": [
                     {
                       "id": "CO LA TV-140000",
@@ -1063,7 +513,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/59444581.m3u8"
+                          "url": "https://live05.wecile.app/live/33860426.m3u8"
                         }
                       ]
                     }
@@ -1075,7 +525,7 @@
         },
         {
           "id": "CO LA TV-154000",
-          "name": "⚽ 15:40 | CLB Western Sydney vs Newcastle Jets",
+          "name": "⚽ 15:40 | Western Sydney vs Newcastle Jets",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1102,7 +552,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-154000",
-                  "name": "15:40 | CLB Western Sydney vs Newcastle Jets",
+                  "name": "15:40 | Western Sydney vs Newcastle Jets",
                   "streams": [
                     {
                       "id": "CO LA TV-154000",
@@ -1363,7 +813,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/59444581.m3u8"
+                          "url": "https://live05.wecile.app/live/33860426.m3u8"
                         }
                       ]
                     }
@@ -1475,7 +925,7 @@
         },
         {
           "id": "CO LA TV-190000",
-          "name": "⚽ 19:00 | CLB PSS Sleman vs Persija Jakarta",
+          "name": "⚽ 19:00 | PSS Sleman vs Persija Jakarta",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1502,7 +952,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-190000",
-                  "name": "19:00 | CLB PSS Sleman vs Persija Jakarta",
+                  "name": "19:00 | PSS Sleman vs Persija Jakarta",
                   "streams": [
                     {
                       "id": "CO LA TV-190000",
@@ -1525,7 +975,7 @@
         },
         {
           "id": "CO LA TV-191500",
-          "name": "⚽ 19:15 | Thành phố Hồ Chí Minh vs Bình Phước",
+          "name": "⚽ 19:15 | CA TP Hồ Chí Minh vs Đồng Nai",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1552,7 +1002,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-191500",
-                  "name": "19:15 | Thành phố Hồ Chí Minh vs Bình Phước",
+                  "name": "19:15 | CA TP Hồ Chí Minh vs Đồng Nai",
                   "streams": [
                     {
                       "id": "CO LA TV-191500",
@@ -1575,7 +1025,7 @@
         },
         {
           "id": "CO LA TV-193000",
-          "name": "⚽ 19:30 | Aston Villa vs CLB Leeds United",
+          "name": "⚽ 19:30 | Aston Villa vs Leeds United",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1602,7 +1052,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-193000",
-                  "name": "19:30 | Aston Villa vs CLB Leeds United",
+                  "name": "19:30 | Aston Villa vs Leeds United",
                   "streams": [
                     {
                       "id": "CO LA TV-193000",
@@ -1625,7 +1075,7 @@
         },
         {
           "id": "CO LA TV-193000",
-          "name": "⚽ 19:30 | CLB Bolton Wanderers vs CLB Burnley",
+          "name": "⚽ 19:30 | Bolton Wanderers vs Burnley",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1652,7 +1102,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-193000",
-                  "name": "19:30 | CLB Bolton Wanderers vs CLB Burnley",
+                  "name": "19:30 | Bolton Wanderers vs Burnley",
                   "streams": [
                     {
                       "id": "CO LA TV-193000",
@@ -1675,7 +1125,7 @@
         },
         {
           "id": "CO LA TV-193000",
-          "name": "⚽ 19:30 | CLB Sheffield United vs CLB Middlesbrough",
+          "name": "⚽ 19:30 | Sheffield United vs Middlesbrough",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1702,7 +1152,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-193000",
-                  "name": "19:30 | CLB Sheffield United vs CLB Middlesbrough",
+                  "name": "19:30 | Sheffield United vs Middlesbrough",
                   "streams": [
                     {
                       "id": "CO LA TV-193000",
@@ -1825,7 +1275,7 @@
         },
         {
           "id": "CO LA TV-220000",
-          "name": "⚽ 22:00 | Wolverhampton Wanderers vs CLB Swansea City",
+          "name": "⚽ 22:00 | Wolves vs Swansea City",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1852,7 +1302,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-220000",
-                  "name": "22:00 | Wolverhampton Wanderers vs CLB Swansea City",
+                  "name": "22:00 | Wolves vs Swansea City",
                   "streams": [
                     {
                       "id": "CO LA TV-220000",
@@ -1875,7 +1325,7 @@
         },
         {
           "id": "CO LA TV-220000",
-          "name": "⚽ 22:00 | CLB Ipswich Town vs Câu lạc bộ bóng đá Brentford",
+          "name": "⚽ 22:00 | Ipswich Town vs Brentford",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1902,7 +1352,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-220000",
-                  "name": "22:00 | CLB Ipswich Town vs Câu lạc bộ bóng đá Brentford",
+                  "name": "22:00 | Ipswich Town vs Brentford",
                   "streams": [
                     {
                       "id": "CO LA TV-220000",
@@ -1925,7 +1375,7 @@
         },
         {
           "id": "CO LA TV-220000",
-          "name": "⚽ 22:00 | Câu lạc bộ Tottenham Hotspur vs Câu lạc bộ bóng đá Bournemouth",
+          "name": "⚽ 22:00 | Tottenham Hotspur vs Bournemouth",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1952,7 +1402,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-220000",
-                  "name": "22:00 | Câu lạc bộ Tottenham Hotspur vs Câu lạc bộ bóng đá Bournemouth",
+                  "name": "22:00 | Tottenham Hotspur vs Bournemouth",
                   "streams": [
                     {
                       "id": "CO LA TV-220000",
@@ -1975,7 +1425,7 @@
         },
         {
           "id": "CO LA TV-220000",
-          "name": "⚽ 22:00 | Câu lạc bộ bóng đá Fulham vs Brighton & Hove Albion FC",
+          "name": "⚽ 22:00 | Fulham vs Brighton",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2002,7 +1452,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-220000",
-                  "name": "22:00 | Câu lạc bộ bóng đá Fulham vs Brighton & Hove Albion FC",
+                  "name": "22:00 | Fulham vs Brighton",
                   "streams": [
                     {
                       "id": "CO LA TV-220000",
@@ -2025,7 +1475,7 @@
         },
         {
           "id": "CO LA TV-220000",
-          "name": "⚽ 22:00 | Câu lạc bộ Kortrijk vs Cercle Brugge KSV",
+          "name": "⚽ 22:00 | Kortrijk vs Cercle Brugge KSV",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2052,7 +1502,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-220000",
-                  "name": "22:00 | Câu lạc bộ Kortrijk vs Cercle Brugge KSV",
+                  "name": "22:00 | Kortrijk vs Cercle Brugge KSV",
                   "streams": [
                     {
                       "id": "CO LA TV-220000",
@@ -2175,7 +1625,7 @@
         },
         {
           "id": "CO LA TV-220000",
-          "name": "⚽ 22:00 | West Ham United vs Câu lạc bộ bóng đá Norwich City",
+          "name": "⚽ 22:00 | West Ham United vs Norwich City",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2202,7 +1652,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-220000",
-                  "name": "22:00 | West Ham United vs Câu lạc bộ bóng đá Norwich City",
+                  "name": "22:00 | West Ham United vs Norwich City",
                   "streams": [
                     {
                       "id": "CO LA TV-220000",
@@ -2325,7 +1775,7 @@
         },
         {
           "id": "CO LA TV-003000",
-          "name": "⚽ 00:30 | CLB Hull City vs Liverpool",
+          "name": "⚽ 00:30 | Hull City vs Liverpool",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2352,7 +1802,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-003000",
-                  "name": "00:30 | CLB Hull City vs Liverpool",
+                  "name": "00:30 | Hull City vs Liverpool",
                   "streams": [
                     {
                       "id": "CO LA TV-003000",
@@ -2375,7 +1825,7 @@
         },
         {
           "id": "CO LA TV-004500",
-          "name": "⚽ 00:45 | CLB Kilmarnock vs Câu lạc bộ bóng đá Rangers",
+          "name": "⚽ 00:45 | Kilmarnock vs Rangers",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2402,7 +1852,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-004500",
-                  "name": "00:45 | CLB Kilmarnock vs Câu lạc bộ bóng đá Rangers",
+                  "name": "00:45 | Kilmarnock vs Rangers",
                   "streams": [
                     {
                       "id": "CO LA TV-004500",
@@ -2525,7 +1975,7 @@
         },
         {
           "id": "CO LA TV-030000",
-          "name": "⚽ 03:00 | Câu lạc bộ bóng đá Newcastle United vs Câu lạc bộ bóng đá thành phố Manchester ",
+          "name": "⚽ 03:00 | Newcastle United vs Manchester City",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2552,7 +2002,7 @@
               "contents": [
                 {
                   "id": "CO LA TV-030000",
-                  "name": "03:00 | Câu lạc bộ bóng đá Newcastle United vs Câu lạc bộ bóng đá thành phố Manchester ",
+                  "name": "03:00 | Newcastle United vs Manchester City",
                   "streams": [
                     {
                       "id": "CO LA TV-030000",
@@ -2563,7 +2013,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/79665343.m3u8"
+                          "url": "https://live05.wecile.app/live/08552895.m3u8"
                         }
                       ]
                     }
@@ -2974,6 +2424,56 @@
           ]
         },
         {
+          "id": "CO LA TV-111000",
+          "name": "⚽ 11:10 | Kashiwa Reysol vs Gamba Osaka",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/football/team/d272859d78eb8ca7a14753f4293fbf45.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-111000",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-111000",
+                  "name": "11:10 | Kashiwa Reysol vs Gamba Osaka",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-111000",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/33860426.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "CO LA TV-111500",
           "name": "⚽ 11:15 | Melbourne City Nữ vs Sydney Nữ",
           "type": "single",
@@ -3163,7 +2663,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/33860426.m3u8"
+                          "url": "https://live05.wecile.app/live/88508431.m3u8"
                         }
                       ]
                     }
@@ -3224,6 +2724,56 @@
           ]
         },
         {
+          "id": "CO LA TV-130500",
+          "name": "⚽ 13:05 | Kashima Antlers vs Yokohama FC",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "image": {
+            "padding": 1,
+            "background_color": "#ececec",
+            "display": "contain",
+            "url": "https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png!w80",
+            "width": 1600,
+            "height": 1200
+          },
+          "labels": [
+            {
+              "text": "● Live",
+              "position": "top-left",
+              "color": "#00ffffff",
+              "text_color": "#ff0000"
+            }
+          ],
+          "sources": [
+            {
+              "id": "CO LA TV-130500",
+              "name": "CO LA TV",
+              "contents": [
+                {
+                  "id": "CO LA TV-130500",
+                  "name": "13:05 | Kashima Antlers vs Yokohama FC",
+                  "streams": [
+                    {
+                      "id": "CO LA TV-130500",
+                      "name": "Chính",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1",
+                          "name": "Link 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://live05.wecile.app/live/59444581.m3u8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "CO LA TV-140000",
           "name": "⚽ 14:00 | Clb Melbourne city vs Auckland FC",
           "type": "single",
@@ -3263,7 +2813,7 @@
                           "name": "Link 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://live05.wecile.app/live/59444581.m3u8"
+                          "url": "https://live05.wecile.app/live/75915087.m3u8"
                         }
                       ]
                     }
