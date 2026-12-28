@@ -1,21 +1,15 @@
 #EXTM3U
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png!w80",06:00 | Miami Heat vs Charlotte Hornets
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",08:30 | Golden State Warriors vs Minnesota Timberwolves
+https://live05.wecile.app/live/90865415.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80",09:00 | Los Angeles Lakers vs Memphis Grizzlies
 https://live05.wecile.app/live/87379114.m3u8
-
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80",06:00 | Cleveland Cavaliers vs Washington Wizards
-https://live05.wecile.app/live/19919577.m3u8
-
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/3f82122a48e98eaccc5e71307eba801a.png!w80",07:00 | Detroit Pistons vs Portland Trail Blazers
-https://live05.wecile.app/live/56998120.m3u8
-
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/5305d1a7b721b5bef418041eff53ba82.png!w80",07:00 | San Antonio Spurs vs Atlanta Hawks
-https://live05.wecile.app/live/82054853.m3u8
 
 #EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80",08:00 | Denver Nuggets vs Indiana Pacers
 https://live05.wecile.app/live/41943555.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",08:30 | Golden State Warriors vs Minnesota Timberwolves
-https://live05.wecile.app/live/90865415.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png!w80",09:00 | Los Angeles Clippers vs Philadelphia 76ers
+https://live05.wecile.app/live/19919577.m3u8
 
 #EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png!w80",13:00 | WS Wanderers Nữ vs Canberra Nữ
 https://live05.wecile.app/live/33860426.m3u8
@@ -28,6 +22,12 @@ https://live05.wecile.app/live/59444581.m3u8
 
 #EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/9f178b01ba7de64be56f17ce63381fc2.png!w80",17:00 | Cong An Ha Noi U19 vs Thanh Hoa U19
 https://live05.wecile.app/live/07808742.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/96108e3d2a3cf92f8f5305e5135f2419.png!w80",18:35 | Zhejiang East Sunshine Medicine vs Qingdao Guoxin Aquatic Products
+https://live05.wecile.app/live/56998120.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/f7ad4ca154d205eb1799c5a1d1ff3370.png!w80",18:35 | Shanxi Fenjiu vs Fujian Xunxing
+https://live05.wecile.app/live/82054853.m3u8
 
 #EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png!w80",19:00 | Pusamania Borneo FC vs CLB Madura United
 https://live05.wecile.app/live/33982309.m3u8
