@@ -1,22 +1,28 @@
 #EXTM3U
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/608b8974ad512df1293585825bef3cee.png!w80",19:20 | Al Bukayriyah vs Al Najma
-https://live05.wecile.app/live/49572724.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/262691204102d2200797f0ac34efb316.png!w80",02:30 | CLB Hull City vs CLB Leeds United
+https://live05.wecile.app/live/14707124.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/c471de7682d1c900df7981bb2cf6536c.png!w80",19:55 | Al Sharjah vs Al Nasr Dubai
-https://live05.wecile.app/live/75748097.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/8b22ab4041e666b996a2d96f20dea707.png!w80",02:30 | Tottenham Hotspur vs Brighton & Hove Albion FC
+https://live05.wecile.app/live/33982309.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/fb44eee02df789207dee98898982cc16.png!w80",18:35 | Shenzhen vs Ningbo Tingwo
-https://live05.wecile.app/live/90865415.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/56eaace9b1e134a8a019029f1fbaa0c5.png!w80",21:40 | Al-Adalah vs Al Zulfi
+https://live05.wecile.app/live/07428422.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/b25897e323bba837824c2d7fead03826.png!w80",18:35 | Jiangsu Kendiya vs Xinjiang Yilite
-https://live05.wecile.app/live/19919577.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/9592d1e0be6375b9e6c5ef169b7aa864.png!w80",03:15 | Everton vs Manchester City
+https://live05.wecile.app/live/16226575.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/f1eb0a2465dd34309c64d113ce0c9b96.png!w80",19:55 | Dubai United vs Khor Fakkan
-https://live05.wecile.app/live/14830711.m3u8
-
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/37fcff6ce887475329b046767bb348a0.png!w80",20:00 | Al Arabi vs Al Hussein
-https://live05.wecile.app/live/33860426.m3u8
-
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png!w80",19:45 | Al-Okhdood vs Al-Orubah
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/31f7d5503f385d972d51ec447809a8a4.png!w80",02:45 | Watford vs Wolverhampton Wanderers
 https://live05.wecile.app/live/88508431.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/78360445c12fa3fdc8b489486fff4eb6.png!w80",03:45 | Benfica vs Sporting
+https://live05.wecile.app/live/99121525.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png!w80",03:15 | Southampton vs West Ham United
+https://live05.wecile.app/live/18812304.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/1091af5aa9fc4a30411785954edb9159.png!w80",02:45 | CLB Burnley vs Lincoln
+https://live05.wecile.app/live/87547578.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/31cb07e323671e2442b8cb2a2e26693d.png!w80",02:45 | CLB Derby County vs CLB Sheffield United
+https://live05.wecile.app/live/97885009.m3u8
 
