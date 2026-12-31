@@ -1,6 +1,9 @@
 #EXTM3U
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/3f82122a48e98eaccc5e71307eba801a.png!w80",07:00 | Detroit Pistons vs New Orleans Pelicans
-https://live05.wecile.app/live/19919577.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png!w80",09:00 | Cartagines vs CLB Deportivo Saprissa
+https://live05.wecile.app/live/59444581.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",10:00 | Golden State Warriors vs Houston Rockets
+https://live05.wecile.app/live/82054853.m3u8
 
 #EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png!w80",07:30 | Toronto Raptors vs Washington Wizards
 https://live05.wecile.app/live/56998120.m3u8
@@ -14,14 +17,11 @@ https://live05.wecile.app/live/87379114.m3u8
 #EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/8c88df221129169246c5b8a82955fa34.png!w80",09:00 | Utah Jazz vs New York Knicks
 https://live05.wecile.app/live/90865415.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png!w80",09:00 | Cartagines vs CLB Deportivo Saprissa
-https://live05.wecile.app/live/59444581.m3u8
-
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",10:00 | Golden State Warriors vs Houston Rockets
-https://live05.wecile.app/live/82054853.m3u8
-
 #EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/55233b8d9e0c1a7348ec42d02a2bd219.png!w80",12:15 | Central Coast Mariners women vs Melbourne City Nữ
 https://live05.wecile.app/live/33860426.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/4eceaeddae174577aa2aed681907c7f7.png!w80",13:30 | Illawarra Hawks vs South East Melbourne
+https://live05.wecile.app/live/19919577.m3u8
 
 #EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/503629cb50e65ea10e315fbf852fc9c5.png!w80",18:00 | Felgueiras vs Estrela
 https://live05.wecile.app/live/75915087.m3u8
