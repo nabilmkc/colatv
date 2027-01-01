@@ -1,7 +1,13 @@
 #EXTM3U
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/1d4c98a8072a4c3c0efc42a790d9c8cb.png!w80",11:00 | Auckland FC vs CLB Adelaide United
-https://live05.wecile.app/live/59444581.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/0ae228b68fbaf8bb4accc5fafe482a43.png!w80",19:30 | Millwall vs Wolverhampton Wanderers
+https://live05.wecile.app/live/33982309.m3u8
 
-#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80",09:00 | Phoenix suns vs New York Knicks
-https://live05.wecile.app/live/41943555.m3u8
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/1125281dafbf06dad029825221e83d5a.png!w80",18:35 | Shanghai vs Beijing Shougang
+https://live05.wecile.app/live/87379114.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/basketball/team/8265cde14b18d7e3716bb1e0b0aed623.png!w80",18:35 | Qingdao Guoxin Aquatic Products vs Shanxi Fenjiu
+https://live05.wecile.app/live/82054853.m3u8
+
+#EXTINF:-1 group-title="CO LA TV" tvg-logo="https://img.cltvap.cc/football/team/c3b8d20e9dfa2c4e81773a78b673413d.png!w80",19:50 | Abha vs Al Fateh
+https://live05.wecile.app/live/79665343.m3u8
 
